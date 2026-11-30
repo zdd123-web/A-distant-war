@@ -1,0 +1,93 @@
+[
+    {
+        "name": "观潮台",
+        "replaces": "Monument",
+        "uniqueTo": "沧澜",
+        "culture": 2,
+        "faith": 1,
+        "cost": 40,
+        "maintenance": 0
+    },
+    {
+        "name": "望月台",
+        "cost": 120,
+        "isWonder": false,
+        "uniqueTo": "玄蟾",
+        "cannotBeBuilt": false,
+        "requiredTech": "月相历算",
+        "uniques": [
+            "[+1 Faith] from [Hill] tiles [in this city]",
+            "[+2 Faith]",
+            "[+2 Culture]"
+        ]
+    },
+    {
+        "name": "商栈",
+        "uniqueTo": "商族",
+        "cost": 0,
+        "maintenance": 0,
+        "percentStatBonus": {
+            "gold": 20
+        },
+        "uniques": [
+            "Cannot be built"
+        ],
+        "civilopediaText": [
+            {
+                "text": "商族专属建筑，无法手动建造。每座城市自动拥有，为本城提供 10% 金币加成。"
+            }
+        ]
+    },
+    {
+        "name": "契约祭坛",
+        "uniqueTo": "商族",
+        "cost": 120,
+        "requiredTech": "Writing",
+        "maintenance": 1,
+        "cityStrength": 3,
+        "uniques": [
+            "Triggers a [Mercenary_Pact] event"
+        ],
+        "civilopediaText": [
+            {
+                "text": "契约祭坛：签订佣兵契约的圣地。建造完成触发【佣兵契约】事件。"
+            }
+        ]
+    },
+    {
+        "name": "建筑交易",
+        "uniqueTo": "商族",
+        "cost": 120,
+        "requiredTech": "Writing",
+        "maintenance": 1,
+        "cityStrength": 3,
+        "uniques": [
+            "Triggers a [Bargain_Construction] event"
+        ],
+        "civilopediaText": [
+            {
+                "text": "契约祭坛：签订佣兵契约的圣地。建造完成触发【佣兵契约】事件。"
+            }
+        ]
+    },
+    {
+        "name": "观潮台",
+        "culture": 2,
+        "faith": 1,
+        "maintenance": 0
+        "uniques": [
+        "Unbuildable",
+        ],
+    },
+    {
+        "name": "望月台",
+        "isWonder": false,
+        "cannotBeBuilt": false,
+        "uniques": [
+            "Unbuildable",
+            "[+1 Faith] from [Hill] tiles [in this city]",
+            "[+2 Faith]",
+            "[+2 Culture]"
+        ]
+    }
+]
