@@ -83,7 +83,6 @@
         "name": "望月台",
         "isWonder": false,
         "cannotBeBuilt": false,
-        "requiredTech": "月相历算",
         "uniques": [
             "Unbuildable",
             "[+1 Faith] from [Hill] tiles [in this city]",
