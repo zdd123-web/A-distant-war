@@ -16,7 +16,7 @@
         "cannotBeBuilt": false,
         "requiredTech": "月相历算",
         "uniques": [
-            "[+1 Faith] from [Hill] tiles [in all cities]",
+            "[+1 Faith] from [Hill] tiles [in this city]",
             "[+2 Faith]",
             "[+2 Culture]"
         ]
@@ -86,7 +86,7 @@
         "requiredTech": "月相历算",
         "uniques": [
             "Unbuildable",
-            "[+1 Faith] from [Hill] tiles [in all cities]",
+            "[+1 Faith] from [Hill] tiles [in this city]",
             "[+2 Faith]",
             "[+2 Culture]"
         ]
