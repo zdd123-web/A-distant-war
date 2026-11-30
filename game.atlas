@@ -6,14 +6,14 @@ filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
 BuildingIcons/观潮台
   rotate: false
-  xy: 976, 4
+  xy: 1300, 4
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/观潮台.
   rotate: false
-  xy: 976, 4
+  xy: 1300, 4
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
@@ -27,14 +27,14 @@ NationIcons/商族
   index: -1
 NationIcons/沧澜
   rotate: false
-  xy: 652, 4
+  xy: 976, 4
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/玄蟾
   rotate: false
-  xy: 868, 4
+  xy: 1192, 4
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
@@ -81,9 +81,16 @@ UnitIcons/月蟾卫
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/工武勇士
+UnitIcons/圣徒使者
   rotate: false
   xy: 544, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/工武勇士
+  rotate: false
+  xy: 760, 4
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
@@ -95,9 +102,37 @@ UnitPromotionIcons/冰封迟滞
   orig: 100, 100
   offset: 0, 0
   index: -1
+UnitPromotionIcons/圣战
+  rotate: false
+  xy: 652, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/月华护佑 I
+  rotate: false
+  xy: 868, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/月华护佑 II
+  rotate: false
+  xy: 868, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/月华护佑 III
+  rotate: false
+  xy: 868, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 UnitPromotionIcons/潮涌
   rotate: false
-  xy: 760, 4
+  xy: 1084, 4
   size: 100, 100
   orig: 100, 100
   offset: 0, 0

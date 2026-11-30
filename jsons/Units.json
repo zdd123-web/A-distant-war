@@ -161,15 +161,17 @@
 {
     "name": "圣徒使者",
     "unitType": "Civilian",
-    "movement": 2,
+    "requiredTech": "Animal Husbandry",
+    "obsoleteTech": "Astronomy",
+    "movement": 3,
     "promotions": [
         "圣战"
     ],
     "uniques": [
+        "Unbuildable",
+        "Can be purchased for [100] [Faith] [in all cities]",
         "Great Person - Prophet",
         "Is part of Great Person group [Prophet]",
-        "May found a religion",
-        "May enhance a religion",
         "Can spread religion",
         "Religious Unit",
         "Uncapturable",

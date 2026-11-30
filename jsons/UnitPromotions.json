@@ -63,11 +63,11 @@
         "name": "圣战",
         "unitTypes": [],
         "uniques": [
-            "[+15]% Strength bonus for [Military] units within [1] tiles"
+            "[+10]% Strength bonus for [Military] units within [0] tiles"
         ],
         "civilopediaText": [
         {
-            "text": "圣神光环：持有者1格范围内所有友方军事单位获得+15%%战斗力加成。"
+            "text": "圣神光环：持有者0格范围内所有友方军事单位获得+10%战斗力加成。"
             }
         ]
     }
