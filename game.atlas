@@ -11,6 +11,13 @@ BuildingIcons/观潮台
   orig: 100, 100
   offset: 0, 0
   index: -1
+BuildingIcons/观潮台.
+  rotate: false
+  xy: 976, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 NationIcons/商族
   rotate: false
   xy: 436, 4

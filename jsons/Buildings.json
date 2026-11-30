@@ -71,7 +71,7 @@
         ]
     },
     {
-        "name": "观潮台",
+        "name": "观潮台.",
         "culture": 2,
         "faith": 1,
         "maintenance": 0
@@ -80,7 +80,7 @@
         ],
     },
     {
-        "name": "望月台",
+        "name": "望月台.",
         "isWonder": false,
         "cannotBeBuilt": false,
         "uniques": [

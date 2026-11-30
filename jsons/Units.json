@@ -157,5 +157,30 @@
     "civilopediaText": [
         {"text": "流亡望月斥候。契约祭坛事件召唤的佣兵，无法建造。"}
     ]
+},
+{
+    "name": "圣徒使者",
+    "unitType": "Civilian",
+    "movement": 2,
+    "promotions": [
+        "圣战"
+    ],
+    "uniques": [
+        "Great Person - Prophet",
+        "Is part of Great Person group [Prophet]",
+        "May found a religion",
+        "May enhance a religion",
+        "Can spread religion",
+        "Religious Unit",
+        "Uncapturable",
+        "Cannot attack",
+        "May enter foreign tiles without open borders",
+        "Never appears as a Barbarian unit"
+    ],
+    "civilopediaText": [
+        {
+            "text": "神的先知，行走时圣光环绕，身旁友军战斗力提升。"
+        }
+    ]
 }
 ]

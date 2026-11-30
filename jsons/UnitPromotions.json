@@ -58,5 +58,17 @@
             "[+50]% XP gained from combat",
             "[+1] Sight"
         ]
+    },
+    {
+        "name": "圣战",
+        "unitTypes": [],
+        "uniques": [
+            "[+15]% Strength bonus for [Military] units within [1] tiles"
+        ],
+        "civilopediaText": [
+        {
+            "text": "圣神光环：持有者1格范围内所有友方军事单位获得+15%%战斗力加成。"
+            }
+        ]
     }
 ]
