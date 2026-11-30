@@ -1,0 +1,161 @@
+[
+    {
+        "name": "沧澜卫卒",
+        "unitType": "Sword",
+        "replaces": "Warrior",
+        "uniqueTo": "沧澜",
+        "strength": 12,
+        "movement": 2,
+        "cost": 40,
+        "requiredTech": "Agriculture",
+        "upgradesTo": "Swordsman",
+        "promotions": [
+            "潮涌"
+        ]
+    },
+    {
+        "name": "冰弓手",
+        "unitType": "Archery",
+        "replaces": "Composite Bowman",
+        "uniqueTo": "沧澜",
+        "strength": 14,
+        "rangedStrength": 22,
+        "movement": 2,
+        "cost": 110,
+        "requiredTech": "Mathematics",
+        "upgradesTo": "Crossbowman",
+        "uniques": [
+            "[Target Unit] gains the [冰封迟滞] status for [3] turn(s) <upon damaging a [Military] unit>"
+        ]
+    },
+    {
+        "name": "月蟾卫",
+        "unitType": "Sword",
+        "uniqueTo": "玄蟾",
+        "replaces": "Swordsman",
+        "movement": 2,
+        "strength": 16,
+        "cost": 75,
+        "requiredTech": "Iron Working",
+        "obsoleteTech": "Steel",
+        "requiredResource": "Iron",
+        "upgradesTo": "Longswordsman",
+        "promotions": ["月视", "月华护佑 I"],
+        "uniques": [],
+        "attackSound": "metalhit",
+        "civilopediaText": [
+            {"text": "月视","link": "UnitPromotion/月视"},
+            {"text": "月华护佑 I","link": "UnitPromotion/月华护佑 I"}
+        ]
+    },
+    {
+        "name": "望月斥候",
+        "unitType": "Scout",
+        "uniqueTo": "玄蟾",
+        "movement": 3,
+        "strength": 10,
+        "rangedStrength":16,
+        "range":3,
+        "cost": 80,
+        "requiredTech": "月相历算",
+        "obsoleteTech": "Scientific Theory",
+        "promotions": ["月视", "月华护佑 I"],
+        "uniques": [
+            "Never appears as a Barbarian unit"
+        ],
+        "attackSound": "nonmetalhit",
+        "civilopediaText": [
+            {"text": "月视","link": "UnitPromotion/月视"}
+            {"text": "月华护佑 I","link": "UnitPromotion/月华护佑 I"}
+        ]
+    },
+    {
+        "name": "工武勇士",
+        "unitType": "Melee",
+        "uniqueTo": "商族",
+        "replaces": "Warrior",
+        "movement": 2,
+        "strength": 8,
+        "cost": 40,
+        "requiredTech": "Animal Husbandry",
+        "obsoleteTech": "Iron Working",
+        "upgradesTo": "Swordsman",
+        "promotions": [],
+        "uniques": [
+            "Can build [All] improvements on tiles"
+        ],
+        "attackSound": "metalhit",
+        "civilopediaText": [
+            {"text": "工武勇士：能征善战，同时拥有工人建造地块改良的能力，商族的多面手。"}
+        ]
+    },
+    {
+    "name": "Canglan_Soldier_Merc",
+    "unitType": "Sword",
+    "strength": 12,
+    "movement": 2,
+    "upgradesTo": "Swordsman",
+    "promotions": [
+        "潮涌"
+    ],
+    "uniques": [
+        "Unbuildable",
+        "Will not be displayed in Civilopedia",
+        "Never appears as a Barbarian unit"
+    ],
+    "civilopediaText": [
+        {"text": "流亡沧澜卫卒。契约祭坛事件召唤的佣兵，无法建造。"}
+    ]
+},
+{
+    "name": "Ice_Archer_Merc",
+    "unitType": "Archery",
+    "strength": 14,
+    "rangedStrength": 22,
+    "movement": 2,
+    "uniques": [
+        "Unbuildable",
+        "Will not be displayed in Civilopedia",
+        "Never appears as a Barbarian unit",
+        "[Target Unit] gains the [冰封迟滞] status for [3] turn(s) <upon damaging a [Military] unit>"
+    ],
+    "civilopediaText": [
+        {"text": "流亡冰弓手。契约祭坛事件召唤的佣兵，无法建造。"}
+    ]
+},
+{
+    "name": "Moon_Toad_Guard_Merc",
+    "unitType": "Sword",
+    "movement": 2,
+    "strength": 16,
+    "upgradesTo": "Longswordsman",
+    "promotions": ["月视", "月华护佑 I"],
+    "uniques": [
+        "Unbuildable",
+        "Will not be displayed in Civilopedia",
+        "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+        {"text": "流亡月蟾卫。契约祭坛事件召唤的佣兵，无法建造。"}
+    ]
+},
+{
+    "name": "Moon_Scout_Merc",
+    "unitType": "Scout",
+    "movement": 3,
+    "strength": 10,
+    "rangedStrength":16,
+    "range":3,
+    "promotions": ["月视", "月华护佑 I"],
+    "uniques": [
+        "Unbuildable",
+        "Will not be displayed in Civilopedia",
+        "Never appears as a Barbarian unit"
+    ],
+    "attackSound": "nonmetalhit",
+    "civilopediaText": [
+        {"text": "流亡望月斥候。契约祭坛事件召唤的佣兵，无法建造。"}
+    ]
+}
+]

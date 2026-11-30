@@ -1,0 +1,83 @@
+[ 
+    {
+        "name": "沧澜",
+        "leaderName": "渊主",
+        "adjective": "沧澜的",
+        "startBias": ["Coast"],
+        "preferredVictoryType": "Scientific",
+        "uniqueName": "沧澜海潮之力",
+        "outerColor": [20, 100, 180],
+        "innerColor": [240, 245, 255],
+        "uniques": [
+            "[+1 Food, +1 Production] from [Water] tiles [in all cities]",
+            "[15]% [Science] [in all coastal cities]",
+            "[+1] Movement <for [Water] units>"
+    ],
+        "capitalName": "溟都",
+        "cities": [
+            "澜城",
+            "汐州",
+            "渚邑",
+            "沱城",
+            "泓都",
+            "浔阳",
+            "沚城",
+            "湄洲",
+            "湛城",
+            "漪都"
+	]
+    },
+    {
+        "name": "玄蟾",
+        "leaderName": "月蟾帝君",
+        "adjective": "玄蟾的",
+        "startBias": ["Hill", "Plains"],
+        "preferredVictoryType": "Cultural",
+        "uniqueName": "太阴月华赐福",
+        "outerColor": [60,40,130],
+        "innerColor": [220,225,255],
+        "uniques": [
+        "[+1 Culture] [in all cities]",
+        "[10]% [Science] [in all cities]"
+    ],
+    "capitalName": "广寒",
+    "cities": [
+        "瑶台",
+        "望舒",
+        "素明",
+        "桂墟",
+        "蟾渚",
+        "魄城",
+        "宵冥",
+        "银墉",
+        "西观",
+        "休寰"
+	]
+    },
+    {
+        "name": "商族",
+        "leaderName": "商王",
+        "uniqueName": "邦国阜财",
+        "uniqueText": "每座城市自动获得【商栈】，提供 10% 金币产出。工武勇士是可以建造地块改良的战斗单位；契约祭坛建成后开启仪式，耗费财富或信仰召来佣兵。",
+        "innerColor": [ 220, 180, 80 ],
+        "outerColor": [ 70, 40, 20 ],
+        "cities": [
+            "Goldhaven",
+            "Coinport",
+            "Marketspire",
+            "Bargainburg",
+            "Treasury",
+            "Guildhall",
+            "Minttown",
+            "Tradeveil"
+        ],
+        "uniques": [
+            "Gain a free [商栈] [in all cities]"
+        ],
+        "civilopediaText": [
+            {
+                "text": "商族重商贸，每城皆设商栈，财源滚滚。工武勇士既能上阵杀敌，又能修筑改良；契约祭坛可以重金召唤远方佣兵为己所用。"
+            }
+        ]
+    }
+]

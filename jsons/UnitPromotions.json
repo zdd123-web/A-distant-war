@@ -1,0 +1,62 @@
+[
+    {
+        "name": "潮涌",
+        "uniques": [
+            "[+1] Movement <in [Water] tiles>",
+            "Eliminates combat penalty for attacking across a coast",
+            "[+1] Movement <in [Coastal] tiles>",
+            "[+10]% Strength <when fighting in [Coastal] tiles>"
+        ]
+    },
+    {
+        "name": "冰封迟滞",
+        "isNegative": true,
+        "uniques": [
+            "[-1] Movement"
+        ]
+    },
+    {
+        "name": "月视",
+        "unitTypes": [],
+        "column": 30,
+        "row": 0,
+        "uniques": [
+            "[+1] Sight"
+        ]
+    },
+    {
+        "name": "月华护佑 I",
+        "unitTypes": [],
+        "column": 31,
+        "row": 1,
+        "uniques": [
+            "[+10]% Strength <in [Hill] tiles>",
+            "[+50]% XP gained from combat",
+            "[This Unit] gains the [月华护佑 II] promotion <upon defeating a [All] unit> <for units without [月华护佑 III]>"
+        ]
+    },
+    {
+        "name": "月华护佑 II",
+        "prerequisites": ["月华护佑 I"],
+        "unitTypes": [],
+        "column": 31,
+        "row": 2,
+        "uniques": [
+            "[+15]% Strength <in [Hill] tiles>",
+            "[+50]% XP gained from combat",
+            "[This Unit] gains the [月华护佑 III] promotion <upon defeating a [All] unit>"
+        ]
+    },
+    {
+        "name": "月华护佑 III",
+        "prerequisites": ["月华护佑 II"],
+        "unitTypes": [],
+        "column": 31,
+        "row": 3,
+        "uniques": [
+            "[+20]% Strength <in [Hill] tiles>",
+            "[+50]% XP gained from combat",
+            "[+1] Sight"
+        ]
+    }
+]

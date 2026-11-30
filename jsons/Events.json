@@ -1,0 +1,72 @@
+[
+    {
+        "name": "Mercenary_Pact",
+        "text": "佣兵契约",
+        "presentation": "Alert",
+        "choices": [
+            {
+                "text": "斥重金雇佣佣兵（消耗350金币）",
+                "uniques": [
+                    "Only available <when number of [[Gold]] is more than [300]>",
+                    "Gain [-350] [Gold]",
+                    "Free [Canglan_Soldier_Merc] appears"
+                ]
+            },
+            {
+                "text": "斥重金雇佣佣兵（消耗450金币）",
+                "uniques": [
+                    "Only available <when number of [[Gold]] is more than [400]>",
+                    "Gain [-450] [Gold]",
+                    "Free [Moon_Scout_Merc] appears"
+                ]
+            },
+            {
+                "text": "以信仰召唤圣武士（消耗250信仰）",
+                "uniques": [
+                    "Only available <when number of [[Faith]] is more than [200]>",
+                    "Gain [-250] [Faith]",
+                    "Free [Ice_Archer_Merc] appears"
+                ]
+            },
+            {
+                "text": "以信仰召唤圣武士（消耗200信仰）",
+                "uniques": [
+                    "Only available <when number of [[Faith]] is more than [150]>",
+                    "Gain [-200] [Faith]",
+                    "Free [Moon_Toad_Guard_Merc] appears"
+                ]
+            },
+            {
+                "text": "拒绝这份危险契约",
+                "uniques": []
+            }
+        ]
+    },
+    {
+        "name": "Bargain_Construction",
+        "text": "建筑交易",
+        "presentation": "Alert",
+        "choices": [
+            {
+                "text": "斥资购置建筑（消耗200金币）",
+                "uniques": [
+                    "Only available <when number of [[Gold]] is more than [100]>",
+                    "Gain [-200] [Gold]",
+                    "Gain a free [观潮台] [in capital]"
+                ]
+            },
+            {
+                "text": "斥资购置建筑（消耗400金币）",
+                "uniques": [
+                    "Only available <when number of [[Gold]] is more than [300]>",
+                    "Gain [-400] [Gold]",
+                    "Gain a free [望月台] [in capital]"
+                ]
+            },
+            {
+                "text": "放弃这笔交易",
+                "uniques": []
+            }
+        ]
+    }
+]

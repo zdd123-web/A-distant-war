@@ -1,0 +1,61 @@
+[
+    {
+        "columnNumber": 18,
+        "era": "Ancient era",
+        "techCost": 55,
+        "buildingCost": 75,
+        "wonderCost": 185,
+        "techs": [
+            {
+                "name": "月相历算",
+                "row": 2,
+                "cost": 120,
+                "prerequisites": ["Calendar"],
+                "uniqueTo": "玄蟾",
+                "quote": "'月有盈亏，世事循之。' ——月蟾帝君",
+                "uniques": []
+            }
+        ]
+    },
+    {
+        "columnNumber": 19,
+        "era": "Medieval era",
+        "techCost": 485,
+        "buildingCost": 160,
+        "wonderCost": 400,
+        "techs": [
+            {
+                "name": "银辉铸仪",
+                "row": 2,
+                "cost": 320,
+                "prerequisites": ["Astronomy","月相历算"],
+                "uniqueTo": "玄蟾",
+                "quote": "'铸银为镜，以揽清辉。'",
+                "uniques": [
+                    "[+15]% [Culture] [in all cities]"
+                ]
+            }
+        ]
+    },
+    {
+        "columnNumber": 20,
+        "era": "Industrial era",
+        "techCost": 1600,
+        "buildingCost": 300,
+        "wonderCost": 750,
+        "techs": [
+            {
+                "name": "太阴化魂",
+                "row": 2,
+                "cost": 750,
+                "prerequisites": ["Satellites","银辉铸仪"],
+                "uniqueTo": "玄蟾",
+                "quote": "'月华落土，魂归清宵。'",
+                "uniques": [
+                    "[+3 Faith] <in [Mountain] tiles>",
+                    "[+2 Culture] <in [Mountain] tiles>"
+                ]
+            }
+        ]
+    }
+]
