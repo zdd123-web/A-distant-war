@@ -83,6 +83,7 @@
     {
 	"name": "影跃之域",
 	"leaderName": "黑羽影姬",
+                "startBias":["Elevated"],
 	"adjective": ["影跃"],
 	"preferredVictoryType": "Domination",
 	"startIntroPart1": "自暗影与帷幕之中，我军悄然出击，于故土之内隐匿行踪。",
@@ -101,7 +102,9 @@
 		"Comment [影跃晋升：陆地单位本回合未行动时可在己方领土空降；单位对全部非相邻敌方单位隐形。]",
                                 "Comment [影障壁垒替换城墙：该城市山脉地块+2粮食，+1产能。]",
 		"Comment [------------------]",
-		"[Land] units gain the [影跃] promotion",
+                                "[+1 Food, +1 Production] from [Mountain] tiles [in all cities]",
+                                "[+15]% [Science] [in all Mountain cities]",
+		"[Land] units gain the [影跃] promotion"
 	],
 	"cities": [
 		"影京",
