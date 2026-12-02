@@ -1,0 +1,6 @@
+[
+    {
+        "name": "Ancient Era",
+        "startingUnits": ["CustomSettler","Scout","Warrior"]
+    }
+]

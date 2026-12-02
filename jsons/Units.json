@@ -1,4 +1,32 @@
 [
+    // 修改原版Settler：禁止建造
+    {
+        "name": "Settler",
+        "unitType": "Civilian",
+        "movement": 3,
+        "cost": 80,
+        "uniques": [
+            "[+1] Sight",
+            "Founds a new city",
+            "Excess Food converted to Production when under construction",
+            "Requires at least [2] population",
+            "Unbuildable"
+        ]
+    },
+    // 【全局替代原版移民】CustomSettler，复制原版全部属性，不触发捕获转工人
+    {
+        "name": "CustomSettler",
+        "unitType": "Civilian",
+        "movement": 3,
+        "cost": 80,
+        "requiredTech": "Pottery",
+        "uniques": [
+            "[+1] Sight",
+            "Founds a new city",
+            "Excess Food converted to Production when under construction",
+            "Requires at least [2] population"
+        ]
+    },
     {
         "name": "沧澜卫卒",
         "unitType": "Sword",
