@@ -1,0 +1,10 @@
+{
+    "name": "Global uniques",
+    "uniques": [
+            "[1] free [Missionary] units appear <after adopting [Religious Expansion]> <upon founding a Religion>",
+            "[1] free [Missionary] units appear <upon adopting [Religious Unity]>",
+            "May choose [1] additional belief(s) of any type when [enhancing] a religion",
+            "[+1 Gold] <for every [20] [Faith]> <before turn number [51]><after adopting [Tithes]>",
+            "[+1 Gold] <for every [30] [Faith]> <after turn number [50]><after adopting [Tithes]>"
+     ]
+}

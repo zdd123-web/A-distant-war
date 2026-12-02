@@ -65,7 +65,7 @@
         ],
         "attackSound": "nonmetalhit",
         "civilopediaText": [
-            {"text": "月视","link": "UnitPromotion/月视"}
+            {"text": "月视","link": "UnitPromotion/月视"},
             {"text": "月华护佑 I","link": "UnitPromotion/月华护佑 I"}
         ]
     },
@@ -122,8 +122,8 @@
     "civilopediaText": [
         {"text": "流亡冰弓手。契约祭坛事件召唤的佣兵，无法建造。"}
     ]
-},
-{
+    },
+    {
     "name": "Moon_Toad_Guard_Merc",
     "unitType": "Sword",
     "movement": 2,
@@ -139,8 +139,8 @@
     "civilopediaText": [
         {"text": "流亡月蟾卫。契约祭坛事件召唤的佣兵，无法建造。"}
     ]
-},
-{
+    },
+    {
     "name": "Moon_Scout_Merc",
     "unitType": "Scout",
     "movement": 3,
@@ -157,8 +157,8 @@
     "civilopediaText": [
         {"text": "流亡望月斥候。契约祭坛事件召唤的佣兵，无法建造。"}
     ]
-},
-{
+    },
+    {
     "name": "圣徒使者",
     "unitType": "Civilian",
     "requiredTech": "Animal Husbandry",
@@ -184,5 +184,26 @@
             "text": "神的先知，行走时圣光环绕，身旁友军战斗力提升。"
         }
     ]
-}
+    },
+    {
+	"name": "FaithProphet",
+	"unitType": "Civilian",
+	"movement": 2,
+	"uniques": [
+                                "Limited to [1] per Civilization",
+		"Can instantly construct a [Holy site] improvement <by consuming this unit> <if it hasn't used other actions yet>",
+		"Can Spread Religion <for [2] movement> <[4] times> <after which this unit is consumed>",
+		"Removes other religions when spreading religion",
+		"May found a religion <by consuming this unit> <if it hasn't used other actions yet>",
+		"May enhance a religion <by consuming this unit>  <if it hasn't used other actions yet>",
+		"May enter foreign tiles without open borders",
+		"[-1] Sight",
+		"Great Person - [Faith]",
+		"Religious Unit",
+		"Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
+		"Uncapturable",
+		"Unbuildable"
+	],
+	"religiousStrength": 1000
+    }
 ]

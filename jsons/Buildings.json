@@ -71,6 +71,17 @@
         ]
     },
     {
+	"name": "影障壁垒",
+                "uniqueTo": "影跃之域",
+	"replaces": "Walls",
+	"cost": 75,
+	"prereqTech": "Masonry",
+	"cityStrength": 10
+	"uniques": [
+		"[+2 Food, +1 Production] from [Mountain] tiles [in this city]"
+	]
+    },
+    {
         "name": "观潮台.",
         "culture": 2,
         "faith": 1,
