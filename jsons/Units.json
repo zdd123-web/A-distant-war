@@ -98,10 +98,10 @@
         "unitType": "Archery",
         "replaces": "Composite Bowman",
         "uniqueTo": "沧澜",
-        "strength": 14,
-        "rangedStrength": 22,
+        "strength": 11,
+        "rangedStrength": 16,
         "movement": 2,
-        "cost": 110,
+        "cost": 100,
         "requiredTech": "Mathematics",
         "upgradesTo": "Crossbowman",
         "uniques": [
@@ -136,7 +136,7 @@
         "strength": 10,
         "rangedStrength":16,
         "range":3,
-        "cost": 80,
+        "cost": 100,
         "requiredTech": "月相历算",
         "obsoleteTech": "Scientific Theory",
         "promotions": ["月视", "月华护佑 I"],
@@ -190,8 +190,8 @@
 {
     "name": "Ice_Archer_Merc",
     "unitType": "Archery",
-    "strength": 14,
-    "rangedStrength": 22,
+    "strength": 11,
+    "rangedStrength": 16,
     "movement": 2,
     "uniques": [
         "Unbuildable",
