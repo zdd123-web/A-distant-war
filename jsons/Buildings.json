@@ -1,4 +1,39 @@
 [
+{
+	"name": "Cathedral",
+	"cost": 50,
+	"faith": 1,
+	"culture": 3,
+	"happiness": 1,
+	"greatPersonPoints": {"Great Artist": 1},
+	"specialistSlots": {"Artist": 1},
+	"uniques": ["Worship Building", "Unbuildable", "Only available <after adopting [Cathedrals]>", "[+100]% production cost <after adopting [Monumentality]> <hidden from users>"]
+},
+{
+	"name": "Monastery",
+	"cost": 50,
+	"culture": 2,
+	"faith": 3,
+	"happiness": 1,
+	"uniques": ["Worship Building","[+1 Culture, +1 Faith] from [Wine] tiles [in this city]", "[+1 Culture, +1 Faith] from [Incense] tiles [in this city]", "Unbuildable", "Only available <after adopting [Monasteries]>", "[+100]% production cost <after adopting [Monumentality]> <hidden from users>"]
+},
+{
+	"name": "Mosque",
+	"cost": 50,
+	"culture": 2,
+	"faith": 3,
+	"happiness": 1,
+	"greatPersonPoints": {"Great Scientist": 1},
+	"uniques": ["Worship Building","Unbuildable", "Only available <after adopting [Mosques]>", "[+100]% production cost <after adopting [Monumentality]> <hidden from users>"]	
+},
+{
+	"name": "Pagoda",
+	"cost": 50,
+	"culture": 2,
+	"faith": 2,
+	"happiness": 2,
+	"uniques": ["Worship Building","Unbuildable", "Only available <after adopting [Pagodas]>", "[+100]% production cost <after adopting [Monumentality]> <hidden from users>"]	
+},
     {
         "name": "观潮台",
         "replaces": "Monument",
@@ -85,6 +120,7 @@
         "name": "观潮台.",
         "culture": 2,
         "faith": 1,
+        "cost": 40,
         "maintenance": 0
         "uniques": [
         "Unbuildable",
@@ -94,6 +130,7 @@
         "name": "望月台.",
         "isWonder": false,
         "cannotBeBuilt": false,
+        "cost": 120,
         "uniques": [
             "Unbuildable",
             "[+1 Faith] from [Hill] tiles [in this city]",
