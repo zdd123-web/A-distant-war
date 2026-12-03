@@ -1,4 +1,39 @@
 [ 
+   {
+    "name": "血族",
+    "leaderName": "始祖吸血鬼",
+    "adjective": ["Vampiric"],
+    "preferredVictoryType": "Domination",
+    "startIntroPart1": "暗夜降临，鲜血即是我们力量的源泉。",
+    "startIntroPart2": "臣服，或者成为我们的食粮。",
+    "declaringWar": "让鲜血浸染这片大地！",
+    "attacked": "愚蠢凡人，你将为挑衅付出代价。",
+    "defeated": "长夜暂歇……但我们不会真正消亡。",
+    "introduction": "欢迎来到永夜的国度。",
+    "neutralHello": "今夜月色正好。",
+    "hateHello": "小心，獠牙已经对准你的咽喉。",
+    "tradeRequest": "或许，我们可以做一笔鲜血与黄金的交易。",
+    "outerColor": [45, 0, 10],
+    "innerColor": [180, 10, 30],
+    "uniqueName": "鲜血盛宴",
+    "uniques": [
+        "Comment [全部陆地单位获得吸血鬼种族晋升，击杀敌人回血并获取文化与科研。]",
+        "Comment [------------------]",
+        "[Land] units gain the [血族] promotion"
+    ],
+    "cities": [
+        "Nocturne Keep",
+        "Bloodspire",
+        "Darkveil",
+        "Redcrypt",
+        "Shadeburg",
+        "Gloomhold",
+        "Veinmoor",
+        "Duskfall",
+        "Sanguine Citadel",
+        "Eternal Night"
+    ]
+    },
     {
         "name": "沧澜",
         "leaderName": "渊主",
@@ -14,6 +49,15 @@
             "[+1] Movement <for [Water] units>"
     ],
         "capitalName": "溟都",
+        "startIntroPart1": "海潮奔涌不息，沧海孕育无尽智识，吾乃渊主，执掌沧澜万水。",
+        "startIntroPart2": "愿洋流载着彼此的智慧，共探世间未知奥秘。",
+        "declaringWar": "怒涛席卷敌疆！沧澜之浪，将吞没你的国度！",
+        "attacked": "你竟敢搅动大海的怒潮？准备承受汪洋的反噬！",
+        "defeated": "潮水暂时退去，但沧海终将再度奔涌归来……",
+        "introduction": "我是渊主，沧澜大海的执掌者。",
+        "neutralHello": "海风带来你的讯息，你有何事相商？",
+        "hateHello": "莫要妄图挑衅大海的底线，吾之耐心有限。",
+        "tradeRequest": "以江海之物产互通有无，于你我皆为有利。",
         "cities": [
             "澜城",
             "汐州",
@@ -40,8 +84,17 @@
         "[+1 Culture] [in all cities]",
         "[+10]% [Science] [in all cities]"
     ],
-    "capitalName": "广寒",
-    "cities": [
+     "capitalName": "广寒",
+     "startIntroPart1": "月华垂落凡尘，广寒清辉遍洒大地，吾为月蟾帝君。",
+     "startIntroPart2": "愿文明之美如月辉流转，在世间留下不朽印记。",
+     "declaringWar": "清光化作霜刃，太阴之力将碾碎你的疆域！",
+     "attacked": "凡人竟敢冒犯月宫威严？月光将审判你的狂妄！",
+     "defeated": "月华暂隐夜幕，但玄蟾的文脉永世不会消散。",
+     "introduction": "我是月蟾帝君，执掌太阴月华，守护玄蟾的文脉。",
+     "neutralHello": "月色静好，不妨坐而论道，共赏文明风华。",
+     "hateHello": "你的行径已经玷污皎洁月华，慎言慎行。",
+     "tradeRequest": "以风雅物产互通，让月华的恩惠惠及双方。",
+     "cities": [
         "瑶台",
         "望舒",
         "素明",
@@ -61,6 +114,15 @@
         "uniqueText": "每座城市自动获得【商栈】，提供 10% 金币产出。工武勇士是可以建造地块改良的战斗单位；契约祭坛建成后开启仪式，耗费财富或信仰召来佣兵。",
         "innerColor": [ 220, 180, 80 ],
         "outerColor": [ 70, 40, 20 ],
+        "startIntroPart1": "车马通四海，货贝聚万财，吾乃商王，执掌邦国商贸。",
+        "startIntroPart2": "互通有无，互利共富，乃是商族世代恪守的信条。",
+        "declaringWar": "财富铸甲，商贾成军，商族的兵锋将踏平你的领地！",
+        "attacked": "你想劫掠商族的财富？那就要付出血的代价！",
+        "defeated": "城池虽失，但经商的智慧永不消亡，终会东山再起。",
+        "introduction": "我是商王，商族之主，天下财货尽入吾眼界。",
+        "neutralHello": "阁下远道而来，是想要商议什么买卖？",
+        "hateHello": "不要损害商族的利益，金钱与刀刃皆不会饶恕你。",
+        "tradeRequest": "让我们缔结贸易，金银财富将滚滚流向你我双方。",
         "cities": [
             "金山城",
             "Coinport",
@@ -83,7 +145,7 @@
     {
 	"name": "影跃之域",
 	"leaderName": "黑羽影姬",
-                "startBias":["Elevated"],
+                "startBias":["Hill"],
 	"adjective": ["影跃"],
 	"preferredVictoryType": "Domination",
 	"startIntroPart1": "自暗影与帷幕之中，我军悄然出击，于故土之内隐匿行踪。",
@@ -103,7 +165,7 @@
                                 "Comment [影障壁垒替换城墙：该城市山脉地块+2粮食，+1产能。]",
 		"Comment [------------------]",
                                 "[+1 Food, +1 Production] from [Mountain] tiles [in all cities]",
-                                "[+15]% [Science] [in all Mountain cities]",
+                                "[+10 Science] from [Mountain] tiles [in all cities]",
 		"[Land] units gain the [影跃] promotion"
 	],
 	"cities": [

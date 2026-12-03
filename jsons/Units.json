@@ -28,6 +28,58 @@
         ]
     },
     {
+    "name": "血裔爆军",
+    "unitType": "Civilian",
+    "replaces": "Great General",
+    "uniqueTo":"血族",
+    "cost": 400,
+    "movement": 2,
+    "strength": 0,
+    "rangedStrength": 0,
+    "uniques": [
+        "Great Person - [Blood Lord]",
+        "Comment [血之领主：替代大军事家。2格内己方陆地军事单位获得战斗力光环，休息回血时相邻单位回复10hp。]",
+        "Comment [------------------]",
+        "[+15]% Strength bonus for [{Land} {Military}] units within [2] tiles",
+        "All adjacent units heal [10] HP when healing",
+    ]
+    },
+    {
+    "name": "血裔骑士",
+    "unitType": "Mounted",
+    "replaces": "Lancer",
+    "uniqueTo": "血族",
+    "strength": 28,
+    "movement": 4,
+    "cost": 240,
+    "requiredTech": "Metallurgy",
+    "upgradesTo": "Cavalry",
+    "promotions": ["Shock I", "血族"],
+    "uniques": [
+        "Comment【血裔骑士：吸血鬼贵族骑兵，冲锋撕裂敌人，于厮杀中汲取鲜血与记忆】",
+        "Comment【--------------------------】",
+        "[+20]% Strength <when attacking>",
+        "Can move after attacking",
+        "[-10]% Strength <when defending>"
+    ]
+    },
+    {
+        "name": "天翔骑士",
+        "unitType": "Mounted",
+        "replaces": "Triplane",
+        "uniqueTo": "影跃之域",
+        "requiredTech": "Compass",
+        "cost": 210,
+        "strength": 30,
+        "rangedStrength": 25,
+        "range": 4,
+        "movement": 1,
+        "interceptRange": 4,
+        "promotions": ["Shock I"],
+        "upgradesTo": "Fighter",
+        "uniques": []
+    },
+    {
         "name": "沧澜卫卒",
         "unitType": "Sword",
         "replaces": "Warrior",

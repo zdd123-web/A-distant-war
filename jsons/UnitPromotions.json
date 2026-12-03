@@ -1,5 +1,16 @@
 [
     {
+	"name": "血族",
+	"uniques": [
+		"Racial",
+		"Comment [吸血鬼：陆地单位吸食敌人鲜血恢复伤势，吞噬敌方记忆转化为文化与科研。]",
+		"Comment [------------------]",
+		"Heals [30] damage if it kills a unit",
+		"Earn [100]% of killed [Military] unit's [Strength] as [Culture]",
+		"Earn [50]% of killed [Military] unit's [Strength] as [Science]"
+	]
+    },
+    {
         "name": "潮涌",
         "uniques": [
             "[+1] Movement <in [Water] tiles>",
