@@ -332,12 +332,7 @@
      {
         "name": "Defender of the Faith",
         "type": "Enhancer",
-        "uniques": ["[+15]% Strength <for [All] units> <when fighting in [Friendly Land] tiles>", "Only available <before adopting [Religious War]> <hidden from users>", "Only available <before adopting [Crusader]> <hidden from users>"]
-     },
-     {
-        "name": "Crusader",
-        "type": "Enhancer",
-        "uniques": ["[+20]% Strength <for [All] units> <when fighting in [Enemy Land] tiles>", "Only available <before adopting [Defender of the Faith]> <hidden from users>", "Only available <before adopting [Religious War]> <hidden from users>"]
+        "uniques": ["[+20]% Strength <for [All] units> <when fighting in [Friendly Land] tiles>", "Only available <before adopting [Religious War]> <hidden from users>", "Only available <before adopting [Crusader]> <hidden from users>"]
      },
      {
         "name": "Itinerant Preachers",
@@ -400,13 +395,13 @@
          "uniques": ["[Faith] cost of purchasing [Missionary] units [-30]%", "[Faith] cost of purchasing [Inquisitor] units [-30]%", "[Faith] cost of purchasing [Great Prophet] units [-30]%"]
      },
      {
+        "name": "Crusader",
+        "type": "Enhancer",
+        "uniques": ["[+20]% Strength <for [All] units> <when fighting in [Enemy Land] tiles>", "Only available <before adopting [Defender of the Faith]> <hidden from users>", "Only available <before adopting [Religious War]> <hidden from users>"]
+     },
+     {
          "name": "Devout Palmer",
          "type": "Enhancer",
          "uniques": ["[Faith] cost of purchasing items in cities [-15]%"]
-     },
-     {
-         "name": "Religious Appeal",
-         "type": "Enhancer",
-         "uniques": ["Comment [[20]% of [Faith] from every [Faith] in the city added to [External Cultural Influence]]", "Only available <when [Cultural] Victory is enabled>"]
      }
  ]

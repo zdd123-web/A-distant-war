@@ -7,7 +7,7 @@
 		"Comment [------------------]",
 		"Heals [30] damage if it kills a unit",
 		"Earn [100]% of killed [Military] unit's [Strength] as [Culture]",
-		"Earn [50]% of killed [Military] unit's [Strength] as [Science]"
+		"Earn [100]% of killed [Military] unit's [Strength] as [Science]"
 	]
     },
     {
@@ -85,10 +85,10 @@
     {
 	"name": "影跃",
 	"uniques": [
-		"Comment [影跃：陆地单位本回合未行动时，可以在己方领土进行空降；单位对非相邻敌方单位隐形。]",
+		"Comment [影跃：陆地单位本回合未行动时，可以在己方领土进行空降；己方单位对其他单位隐形。]",
 		"Comment [------------------]",
 		"May Paradrop to [Land] tiles up to [5] tiles away <in [{Friendly} {Land}] tiles> <if it hasn't used other actions yet>",
-		"Invisible to non‑adjacent enemy units"
+	                "Invisible to non-adjacent units"
 	]
 }
 ]

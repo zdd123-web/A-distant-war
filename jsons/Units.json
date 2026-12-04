@@ -69,9 +69,9 @@
         "replaces": "Triplane",
         "uniqueTo": "影跃之域",
         "requiredTech": "Compass",
-        "cost": 210,
+        "cost": 220,
         "strength": 30,
-        "rangedStrength": 25,
+        "rangedStrength": 27,
         "range": 4,
         "movement": 1,
         "interceptRange": 4,
@@ -266,7 +266,7 @@
     ]
     },
     {
-	"name": "FaithProphet",
+	"name": "固守预言家",
 	"unitType": "Civilian",
 	"movement": 2,
 	"uniques": [
@@ -274,7 +274,6 @@
 		"Can instantly construct a [Holy site] improvement <by consuming this unit> <if it hasn't used other actions yet>",
 		"Can Spread Religion <for [2] movement> <[4] times> <after which this unit is consumed>",
 		"Removes other religions when spreading religion",
-		"May found a religion <by consuming this unit> <if it hasn't used other actions yet>",
 		"May enhance a religion <by consuming this unit>  <if it hasn't used other actions yet>",
 		"May enter foreign tiles without open borders",
 		"[-1] Sight",
