@@ -1,94 +1,26 @@
 [
-    {
-	"name": "血族",
-	"uniques": [
-		"Racial",
-		"Comment [吸血鬼：陆地单位吸食敌人鲜血恢复伤势，吞噬敌方记忆转化为文化与科研。]",
-		"Comment [------------------]",
-		"Heals [30] damage if it kills a unit",
-		"Earn [100]% of killed [Military] unit's [Strength] as [Culture]",
-		"Earn [100]% of killed [Military] unit's [Strength] as [Science]"
-	]
-    },
-    {
-        "name": "潮涌",
-        "uniques": [
-            "[+1] Movement <in [Water] tiles>",
-            "Eliminates combat penalty for attacking across a coast",
-            "[+1] Movement <in [Coastal] tiles>",
-            "[+10]% Strength <when fighting in [Coastal] tiles>"
-        ]
-    },
-    {
-        "name": "冰封迟滞",
-        "isNegative": true,
-        "uniques": [
-            "[-1] Movement"
-        ]
-    },
-    {
-        "name": "月视",
-        "unitTypes": [],
-        "column": 30,
-        "row": 0,
-        "uniques": [
-            "[+1] Sight"
-        ]
-    },
-    {
-        "name": "月华护佑 I",
-        "unitTypes": [],
-        "column": 31,
-        "row": 1,
-        "uniques": [
-            "[+10]% Strength <in [Hill] tiles>",
-            "[+50]% XP gained from combat",
-            "[This Unit] gains the [月华护佑 II] promotion <upon defeating a [All] unit> <for units without [月华护佑 III]>"
-        ]
-    },
-    {
-        "name": "月华护佑 II",
-        "prerequisites": ["月华护佑 I"],
-        "unitTypes": [],
-        "column": 31,
-        "row": 2,
-        "uniques": [
-            "[+15]% Strength <in [Hill] tiles>",
-            "[+50]% XP gained from combat",
-            "[This Unit] gains the [月华护佑 III] promotion <upon defeating a [All] unit>"
-        ]
-    },
-    {
-        "name": "月华护佑 III",
-        "prerequisites": ["月华护佑 II"],
-        "unitTypes": [],
-        "column": 31,
-        "row": 3,
-        "uniques": [
-            "[+20]% Strength <in [Hill] tiles>",
-            "[+50]% XP gained from combat",
-            "[+1] Sight"
-        ]
-    },
-    {
-        "name": "圣战",
-        "unitTypes": [],
-        "uniques": [
-            "[+10]% Strength bonus for [Military] units within [0] tiles"
-        ],
-        "civilopediaText": [
-        {
-            "text": "圣神光环：持有者0格范围内所有友方军事单位获得+10%战斗力加成。"
-            }
-        ]
-    },
-    {
-	"name": "影跃",
-	"uniques": [
-		"Comment [影跃：陆地单位本回合未行动时，可以在己方领土进行空降；己方单位对其他单位隐形。]",
-		"Comment [------------------]",
-		"May Paradrop to [Land] tiles up to [5] tiles away <in [{Friendly} {Land}] tiles> <if it hasn't used other actions yet>",
-	                "Invisible to non-adjacent units"
-	]
-}
+	{
+		"name": "Undead",
+		"uniques": ["Uncapturable", "May capture killed [Military] units"]
+	},
+	{
+		"name": "Breach the Walls",
+		"uniques": ["[+15]% Strength <vs cities> <when attacking>","Double movement in [Fallout]", "[+10]% Strength <when fighting in [Fallout] tiles>"]
+	},
+	{
+		"name": "Eat the Living",
+		"uniques": ["Heals [30] damage if it kills a unit", "Earn [100]% of killed [Military] unit's [Strength] as [Culture]", "Earn [100]% of the damage done to [All] units as [Gold]"]
+	},
+	{
+		"name": "Hard to Kill Twice",
+		"uniques": ["[+15]% Strength <when defending>"]
+	},
+	{
+		"name": "Sickening Plague",
+		"uniques": ["[-10]% Strength for enemy [Military] units in adjacent [All] tiles", "[+5]% Strength <vs [Wounded] units>"]
+	},
+	{
+		"name": "Summon the Lich King",
+		"uniques": ["[Great General] is earned [25]% faster"]
+	}
 ]

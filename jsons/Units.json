@@ -264,25 +264,5 @@
             "text": "神的先知，行走时圣光环绕，身旁友军战斗力提升。"
         }
     ]
-    },
-    {
-	"name": "固守预言家",
-	"unitType": "Civilian",
-	"movement": 2,
-	"uniques": [
-                                "Limited to [1] per Civilization",
-		"Can instantly construct a [Holy site] improvement <by consuming this unit> <if it hasn't used other actions yet>",
-		"Can Spread Religion <for [2] movement> <[4] times> <after which this unit is consumed>",
-		"Removes other religions when spreading religion",
-		"May enhance a religion <by consuming this unit>  <if it hasn't used other actions yet>",
-		"May enter foreign tiles without open borders",
-		"[-1] Sight",
-		"Great Person - [Faith]",
-		"Religious Unit",
-		"Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
-		"Uncapturable",
-		"Unbuildable"
-	],
-	"religiousStrength": 1000
     }
 ]
