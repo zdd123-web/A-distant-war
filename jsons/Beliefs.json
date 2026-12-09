@@ -13,7 +13,7 @@
     {
         "name": "Sacred Path",
         "type": "Pantheon",
-        "uniques": ["[+2 Faith] from every [Jungle]", "[+2 Faith] from every [Forest]", "[+2 Faith] from every [Bamboo]"]
+        "uniques": ["[+2 Faith] from every [Jungle]", "[+2 Faith] from every [Forest]"]
     },
     {
         "name": "God of Water",
@@ -24,11 +24,6 @@
         "name": "God of Abundance",
         "type": "Pantheon",
         "uniques": ["[+1 Faith] from every [{Land} {Bonus resource}]"]
-    },
-    {
-        "name": "Heart of Fire",
-        "type": "Pantheon",
-        "uniques": ["[+1 Faith] from every [Volcanic Soil]", "[+2 Faith] from every [Volcano]", "[+2 Faith] from every [Geothermal Crevice]"]
     },
     {
         "name": "Baptism",
@@ -107,7 +102,7 @@
     {
         "name": "God of the Tides",
         "type": "Pantheon",
-        "uniques": ["[+1 Production] from every [Fishing Boats]", "[+1 Production] from every [Mudflat]"]
+        "uniques": ["[+2 Production] from every [Fishing Boats]"]
     },
     // 战争
     {
@@ -190,7 +185,7 @@
      {
          "name": "Feed the World",
          "type": "Founder",
-         "uniques": ["[+2 Food] from all [Faith] buildings", "[-1 Food] from all [Worship Building] buildings"]
+         "uniques": ["[+2 Food] from all [Faith] buildings"]
      },
      {
          "name": "State Religion",

@@ -1,13 +1,26 @@
 [
     {
+        "name": "火失",
+        "uniques": [
+        "[Target Unit] gains the [灼伤] status for [3] turn(s) <upon damaging a [Military] unit>"
+        ]
+    },
+    {
+        "name": "灼伤",
+        "uniques": [
+            "[This Unit] takes [7] damage <upon turn end>"
+        ]
+    },
+    {
 	"name": "血族",
 	"uniques": [
 		"Racial",
 		"Comment [吸血鬼：陆地单位吸食敌人鲜血恢复伤势，吞噬敌方记忆转化为文化与科研。]",
 		"Comment [------------------]",
 		"Heals [30] damage if it kills a unit",
-		"Earn [100]% of killed [Military] unit's [Strength] as [Culture]",
-		"Earn [100]% of killed [Military] unit's [Strength] as [Science]"
+		"Earn [200]% of killed [Military] unit's [Strength] as [Culture]",
+		"Earn [200]% of killed [Military] unit's [Strength] as [Science]",
+		"[+1] Movement"
 	]
     },
     {

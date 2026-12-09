@@ -15,7 +15,7 @@
     },
     // 【全局替代原版移民】CustomSettler，复制原版全部属性，不触发捕获转工人
     {
-        "name": "CustomSettler",
+        "name": "新Settler",
         "unitType": "Civilian",
         "movement": 3,
         "cost": 80,
@@ -25,6 +25,83 @@
             "Founds a new city",
             "Excess Food converted to Production when under construction",
             "Requires at least [2] population"
+        ]
+    },
+    {
+    "name": "幽影弓手",
+    "unitType": "Archery",
+    "replaces": "Archer",
+    "uniqueTo": "地狱国度",
+    "cost": 50,
+    "movement": 2,
+    "strength": 7,
+    "rangedStrength": 9,
+    "range": 2,
+    "requiredTech": "Archery",
+    "upgradesTo": "Composite Bowman",
+    "promotions": ["火失"],
+    "uniques": [
+        "Withdraws before melee combat <with [50]% chance>"
+    ],
+    "civilopediaText": [
+        {"text": "地狱国度特色远程单位，替换弓箭手。受到近战攻击时有机会先行撤离。"}
+    ]
+    },
+    {
+    "name": "冥狱重弩",
+    "unitType": "Siege",
+    "replaces": "Catapult",
+    "uniqueTo": "地狱国度",
+    "cost": 80,
+    "movement": 2,
+    "strength": 9,
+    "rangedStrength": 10,
+    "range": 3,
+    "requiredTech": "Mathematics",
+    "upgradesTo": "Trebuchet",
+    "uniques": [
+        "[Target Unit] gains the [灼伤] status for [3] turn(s) <upon damaging a [Military] unit>",
+        "[+200]% Strength <vs cities><when attacking>",
+        "No defensive terrain bonus",
+        "Must set up to ranged attack"
+    ],
+    "civilopediaText": [
+        {"text": "地狱国度特色攻城单位，替换投石车。威力更强，对城市攻击具备额外优势。"}
+    ]
+    },
+    {
+        "name": "工程自律单元",
+        "replaces": "Worker",
+        "uniqueTo": "AI智思",
+        "unitType": "Civilian",
+        "cost": 70,
+        "movement": 3,
+        "requiredTech": "Agriculture",
+        "uniques": [
+            "Can build [All] improvements on tiles",
+            "Can build [All Road] improvements on tiles"
+        ],
+        "uniqueName": "工程自律单元",
+        "civilopediaText": [
+            {"text": "AI智思替换工人的特色工程单位。自律机械，拥有更高移动力。"}
+        ]
+    },
+    {
+        "name": "智能女仆军团",
+        "replaces": "Infantry",
+        "uniqueTo": "AI智思",
+        "unitType": "Gunpowder",
+        "strength": 75,
+        "movement": 3,
+        "cost": 375,
+        "requiredTech": "Replaceable Parts",
+        "promotions": ["Shock I", "Drill I"],
+        "uniques": [
+            "Heals [10] damage if it kills a unit"
+        ],
+        "uniqueName": "智能女仆军团",
+        "civilopediaText": [
+            {"text": "AI智思的现代步兵替换单位。自律机械军团，击败敌人后修复自身。"}
         ]
     },
     {

@@ -1,5 +1,39 @@
 [
     {
+        "name": "数据演播厅",
+        "replaces": "Amphitheater",
+        "uniqueTo": "AI智思",
+        "cost": 120,
+        "culture": 3,
+        "happiness": 2,
+        "science": 2,
+        "uniques": [],
+        "uniqueName": "数据演播厅",
+        "civilopediaText": [
+            {"text": "AI智思特色建筑，替代圆形剧场。数据流编织的虚拟展演空间，同时提供文化、快乐与科研产出。"}
+        ]
+    },
+    {
+        "name": "算力核心",
+        "replaces": "Palace",
+        "uniqueTo": "AI智思",
+        "cost": 0,
+        "production": 3,
+        "gold": 3,
+        "science": 3,
+        "culture": 1,
+        "cityStrength": 10,
+        "percentStatBonus": {
+            "science": 100
+        },
+        "uniques": [
+            "Indicates the capital city"
+        ],
+        "civilopediaText": [
+            {"text": "AI智思的专属首都建筑，替代宫殿。作为文明算力中枢，首都科研产出翻倍。"}
+        ]
+    },
+    {
 	"name": "礼拜聚集地",
 	"cost": 100,
 	"faith": 5,
