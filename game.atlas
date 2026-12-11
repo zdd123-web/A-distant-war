@@ -1,208 +1,243 @@
 
 game.png
-size: 2048, 256
+size: 2048, 2048
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
 BuildingIcons/观潮台
   rotate: false
-  xy: 1192, 112
+  xy: 1764, 1656
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/观潮台.
   rotate: false
-  xy: 1192, 112
+  xy: 1764, 1656
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/AI智思
   rotate: false
-  xy: 4, 112
+  xy: 4, 328
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/商族
   rotate: false
-  xy: 328, 112
+  xy: 4, 112
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/地狱国度
   rotate: false
-  xy: 436, 4
+  xy: 1656, 1764
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/影跃之域
   rotate: false
-  xy: 760, 112
+  xy: 220, 220
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/沧澜
   rotate: false
-  xy: 868, 112
+  xy: 1764, 1764
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/玄蟾
   rotate: false
-  xy: 976, 112
+  xy: 328, 220
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/血族
   rotate: false
-  xy: 976, 4
+  xy: 436, 328
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Canglan_Soldier_Merc
   rotate: false
-  xy: 4, 4
+  xy: 1548, 1872
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/沧澜卫卒
   rotate: false
-  xy: 4, 4
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitIcons/CustomSettler
-  rotate: false
-  xy: 112, 112
+  xy: 1548, 1872
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Ice_Archer_Merc
   rotate: false
-  xy: 112, 4
+  xy: 4, 220
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/冰弓手
   rotate: false
-  xy: 112, 4
+  xy: 4, 220
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Moon_Toad_Guard_Merc
   rotate: false
-  xy: 220, 112
+  xy: 112, 328
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/月蟾卫
   rotate: false
-  xy: 220, 112
+  xy: 112, 328
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/冥狱重弩
+  rotate: false
+  xy: 1548, 1764
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/圣徒使者
   rotate: false
-  xy: 328, 4
+  xy: 112, 220
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/天翔骑士
   rotate: false
-  xy: 544, 112
+  xy: 1764, 1872
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/工武勇士
   rotate: false
-  xy: 544, 4
+  xy: 4, 4
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/幽影弓手
   rotate: false
-  xy: 652, 112
+  xy: 4, 436
+  size: 1536, 1536
+  orig: 1536, 1536
+  offset: 0, 0
+  index: -1
+UnitIcons/新Settler
+  rotate: false
+  xy: 328, 328
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/智能女仆军团
+  rotate: false
+  xy: 1548, 1548
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/血裔骑士
   rotate: false
-  xy: 1084, 4
+  xy: 1656, 1548
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/冰封迟滞
   rotate: false
-  xy: 220, 4
+  xy: 1656, 1872
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/圣战
   rotate: false
-  xy: 436, 112
+  xy: 220, 328
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitPromotionIcons/影跃
+UnitPromotionIcons/圣战1
   rotate: false
-  xy: 652, 4
+  xy: 1548, 1656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/影跃 
+  rotate: false
+  xy: 112, 112
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/月华护佑 I
   rotate: false
-  xy: 760, 4
+  xy: 1656, 1656
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/月华护佑 II
   rotate: false
-  xy: 760, 4
+  xy: 1656, 1656
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/月华护佑 III
   rotate: false
-  xy: 760, 4
+  xy: 1656, 1656
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/潮涌
   rotate: false
-  xy: 868, 4
+  xy: 1872, 1872
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/火失
+  rotate: false
+  xy: 112, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/灼伤
+  rotate: false
+  xy: 220, 112
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/血族
   rotate: false
-  xy: 1084, 112
+  xy: 1548, 1440
   size: 100, 100
   orig: 100, 100
   offset: 0, 0

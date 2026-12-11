@@ -24,7 +24,7 @@
         "culture": 1,
         "cityStrength": 10,
         "percentStatBonus": {
-            "science": 100
+            "science": 200
         },
         "uniques": [
             "Indicates the capital city"
@@ -110,12 +110,10 @@
         "percentStatBonus": {
             "gold": 20
         },
-        "uniques": [
-            "Cannot be built"
-        ],
+        "uniques": [],
         "civilopediaText": [
             {
-                "text": "商族专属建筑，无法手动建造。每座城市自动拥有，为本城提供 10% 金币加成。"
+                "text": "商族专属建筑。每座城市自动拥有，为本城提供 10% 金币加成。"
             }
         ]
     },

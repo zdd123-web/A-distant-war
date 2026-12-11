@@ -52,10 +52,10 @@
         "outerColor": [15, 25, 40],
         "innerColor": [0, 200, 220],
         "uniqueName": "超算集群",
-        "uniqueText": "城市每2人口额外获得1点快乐度。进入工业时代之前，所有战斗单位战斗力降低10%。",
         "uniques": [
             "[+1 Happiness] per [2] population [in all cities]",
-            "[-10]% Strength <before the [Industrial era]>"
+            "[-15]% Strength <before the [Industrial era]>",
+            "[-20]% Science cost of researching new Technologies"
         ],
         "cities": [
             "元脑",
@@ -203,7 +203,7 @@
         "name": "商族",
         "leaderName": "商王",
         "uniqueName": "邦国阜财",
-        "uniqueText": "每座城市自动获得【商栈】，提供 10% 金币产出。工武勇士是可以建造地块改良的战斗单位；契约祭坛建成后开启仪式，耗费财富或信仰召来佣兵。",
+        "uniqueText": "每座城市自动获得【商栈】，提供 20% 金币产出。工武勇士是可以建造地块改良的战斗单位；契约祭坛建成后开启仪式，耗费财富或信仰召来佣兵。",
         "innerColor": [ 220, 180, 80 ],
         "outerColor": [ 70, 40, 20 ],
         "startIntroPart1": "车马通四海，货贝聚万财，吾乃商王，执掌邦国商贸。",

@@ -52,7 +52,7 @@
     "unitType": "Siege",
     "replaces": "Catapult",
     "uniqueTo": "地狱国度",
-    "cost": 80,
+    "cost": 85,
     "movement": 2,
     "strength": 9,
     "rangedStrength": 10,
@@ -130,7 +130,7 @@
     "movement": 4,
     "cost": 240,
     "requiredTech": "Metallurgy",
-    "upgradesTo": "Cavalry",
+    "upgradesTo": "Anti-Tank Gun",
     "promotions": ["Shock I", "血族"],
     "uniques": [
         "Comment【血裔骑士：吸血鬼贵族骑兵，冲锋撕裂敌人，于厮杀中汲取鲜血与记忆】",
