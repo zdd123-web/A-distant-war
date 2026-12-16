@@ -7,6 +7,9 @@
         "culture": 3,
         "happiness": 2,
         "science": 2,
+        "specialistSlots": {
+             "Artist": 1
+    }
         "uniques": [],
         "uniqueName": "数据演播厅",
         "civilopediaText": [
@@ -15,6 +18,7 @@
     },
     {
         "name": "算力核心",
+        "isWonder": true,
         "replaces": "Palace",
         "uniqueTo": "AI智思",
         "cost": 0,
@@ -41,8 +45,8 @@
 	"happiness": 5,
 	"uniques": [
                                 "Limited to [1] per Civilization",
-		"Unbuildable"
-		"Can be purchased for [300] [Faith] [in this city]",
+		"Unbuildable",
+		"Can be purchased for [300] [Faith] [in this city]"
 	]
 },
 {
@@ -103,53 +107,6 @@
         ]
     },
     {
-        "name": "商栈",
-        "uniqueTo": "商族",
-        "cost": 0,
-        "maintenance": 0,
-        "percentStatBonus": {
-            "gold": 20
-        },
-        "uniques": [],
-        "civilopediaText": [
-            {
-                "text": "商族专属建筑。每座城市自动拥有，为本城提供 10% 金币加成。"
-            }
-        ]
-    },
-    {
-        "name": "契约祭坛",
-        "uniqueTo": "商族",
-        "cost": 120,
-        "requiredTech": "Writing",
-        "maintenance": 1,
-        "cityStrength": 3,
-        "uniques": [
-            "Triggers a [Mercenary_Pact] event"
-        ],
-        "civilopediaText": [
-            {
-                "text": "契约祭坛：签订佣兵契约的圣地。建造完成触发【佣兵契约】事件。"
-            }
-        ]
-    },
-    {
-        "name": "建筑交易",
-        "uniqueTo": "商族",
-        "cost": 120,
-        "requiredTech": "Writing",
-        "maintenance": 1,
-        "cityStrength": 3,
-        "uniques": [
-            "Triggers a [Bargain_Construction] event"
-        ],
-        "civilopediaText": [
-            {
-                "text": "契约祭坛：签订佣兵契约的圣地。建造完成触发【佣兵契约】事件。"
-            }
-        ]
-    },
-    {
 	"name": "影障壁垒",
                 "uniqueTo": "影跃之域",
 	"replaces": "Walls",
@@ -159,27 +116,5 @@
 	"uniques": [
 		"[+2 Food, +1 Production] from [Mountain] tiles [in this city]"
 	]
-    },
-    {
-        "name": "观潮台.",
-        "culture": 2,
-        "faith": 1,
-        "cost": 40,
-        "maintenance": 0
-        "uniques": [
-        "Unbuildable",
-        ],
-    },
-    {
-        "name": "望月台.",
-        "isWonder": false,
-        "cannotBeBuilt": false,
-        "cost": 120,
-        "uniques": [
-            "Unbuildable",
-            "[+1 Faith] from [Hill] tiles [in this city]",
-            "[+2 Faith]",
-            "[+2 Culture]"
-        ]
     }
 ]

@@ -61,11 +61,11 @@
     },
     {
         "name": "月华护佑 II",
-        "prerequisites": ["月华护佑 I"],
         "unitTypes": [],
         "column": 31,
         "row": 2,
         "uniques": [
+            "[This Unit] loses the [月华护佑 I] promotion",
             "[+15]% Strength <in [Hill] tiles>",
             "[+50]% XP gained from combat",
             "[This Unit] gains the [月华护佑 III] promotion <upon defeating a [All] unit>"
@@ -73,11 +73,11 @@
     },
     {
         "name": "月华护佑 III",
-        "prerequisites": ["月华护佑 II"],
         "unitTypes": [],
         "column": 31,
         "row": 3,
         "uniques": [
+            "[This Unit] loses the [月华护佑 II] promotion",
             "[+20]% Strength <in [Hill] tiles>",
             "[+50]% XP gained from combat",
             "[+1] Sight"

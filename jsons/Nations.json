@@ -16,16 +16,17 @@
 	"outerColor": [40, 0, 0],
 	"innerColor": [148, 22, 22],
 	"uniqueName": "无哀冥土",
- 	"uniqueText": "每座城-2快乐,当快乐低于0时战斗力+25,%产能+20%,人口增长+100%,每座城科研+10%,移动和视野+1。
-当快乐低于-10时战斗力+35%产能+60%人口增长+100%,占领的城市获得一个免费的法庭。",
+ 	"uniqueText": "每个奢侈资源带来的快乐翻倍。
+每座城-2快乐,当快乐低于0时战斗力+25,%产能+20%,人口增长+200%,每座城科研+10%,移动和视野+1。
+当快乐低于-5时战斗力+25%产能+40%,占领的城市获得一个免费的法庭。",
 	"uniques": [
+ 		"[4] Happiness from each type of luxury resource",
  		"[-2 Happiness] [in all cities]",
  		"[+25]% Strength <when below [0] [Happiness]>",
  		"[+20]% [Production] [in all cities] <when below [0] [Happiness]>",
- 		"[+35]% Strength <when below [-10] [Happiness]>",
- 		"[+60]% [Production] [in all cities] <when below [-10] [Happiness]>",
- 		"[+100]% growth [in all cities] <when below [0] [Happiness]>",
- 		"[+100]% growth [in all cities] <when below [-10] [Happiness]>",
+ 		"[+25]% Strength <when below [-5] [Happiness]>",
+ 		"[+40]% [Production] [in all cities] <when below [-5] [Happiness]>",
+ 		"[+200]% growth [in all cities] <when below [0] [Happiness]>",
  		"[+1] Movement <when below [0] [Happiness]>",
  		"[+1] Sight <when below [0] [Happiness]>",
  		"[+10]% [Science] [in all cities] <when below [0] [Happiness]>",
@@ -54,7 +55,7 @@
         "uniqueName": "超算集群",
         "uniques": [
             "[+1 Happiness] per [2] population [in all cities]",
-            "[-15]% Strength <before the [Industrial era]>",
+            "[-10]% Strength <before the [Industrial era]>",
             "[-20]% Science cost of researching new Technologies"
         ],
         "cities": [
@@ -198,41 +199,6 @@
         "西观",
         "休寰"
 	]
-    },
-    {
-        "name": "商族",
-        "leaderName": "商王",
-        "uniqueName": "邦国阜财",
-        "uniqueText": "每座城市自动获得【商栈】，提供 20% 金币产出。工武勇士是可以建造地块改良的战斗单位；契约祭坛建成后开启仪式，耗费财富或信仰召来佣兵。",
-        "innerColor": [ 220, 180, 80 ],
-        "outerColor": [ 70, 40, 20 ],
-        "startIntroPart1": "车马通四海，货贝聚万财，吾乃商王，执掌邦国商贸。",
-        "startIntroPart2": "互通有无，互利共富，乃是商族世代恪守的信条。",
-        "declaringWar": "财富铸甲，商贾成军，商族的兵锋将踏平你的领地！",
-        "attacked": "你想劫掠商族的财富？那就要付出血的代价！",
-        "defeated": "城池虽失，但经商的智慧永不消亡，终会东山再起。",
-        "introduction": "我是商王，商族之主，天下财货尽入吾眼界。",
-        "neutralHello": "阁下远道而来，是想要商议什么买卖？",
-        "hateHello": "不要损害商族的利益，金钱与刀刃皆不会饶恕你。",
-        "tradeRequest": "让我们缔结贸易，金银财富将滚滚流向你我双方。",
-        "cities": [
-            "金山城",
-            "Coinport",
-            "Marketspire",
-            "Bargainburg",
-            "Treasury",
-            "Guildhall",
-            "Minttown",
-            "Tradeveil"
-        ],
-        "uniques": [
-            "Gain a free [商栈] [in all cities]"
-        ],
-        "civilopediaText": [
-            {
-                "text": "商族重商贸，每城皆设商栈，财源滚滚。工武勇士既能上阵杀敌，又能修筑改良；契约祭坛可以重金召唤远方佣兵为己所用。"
-            }
-        ]
     },
     {
 	"name": "影跃之域",
