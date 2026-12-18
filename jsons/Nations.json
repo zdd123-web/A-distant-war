@@ -13,8 +13,8 @@
 	"neutralHello": "冥府的风，是否为你带来安宁？",
 	"hateHello": "你的心中，充斥着凡人无谓的纷争。",
 	"tradeRequest": "这笔交易，或许能让你我各取所需。",
-	"outerColor": [40, 0, 0],
-	"innerColor": [148, 22, 22],
+	"outerColor": [35, 3, 3],
+	"innerColor": [169, 68, 68],
 	"uniqueName": "无哀冥土",
  	"uniqueText": "每个奢侈资源带来的快乐翻倍。
 每座城-2快乐,当快乐低于0时战斗力+25,%产能+20%,人口增长+200%,每座城科研+10%,移动和视野+1。
@@ -106,8 +106,8 @@
     "neutralHello": "今夜月色正好。",
     "hateHello": "小心，獠牙已经对准你的咽喉。",
     "tradeRequest": "或许，我们可以做一笔鲜血与黄金的交易。",
-    "outerColor": [45, 0, 10],
-    "innerColor": [180, 10, 30],
+    "outerColor": [42, 1, 10],
+    "innerColor": [187, 34, 52],
     "uniqueName": "鲜血盛宴",
     "uniques": [
         "Comment [全部陆地单位获得吸血鬼种族晋升，击杀敌人回血并获取文化与科研。]",
@@ -215,8 +215,8 @@
 	"neutralHello": "是什么将你带到了我们的土地？",
 	"hateHello": "小心，黑暗之中无数双眼正在注视着你。",
 	"tradeRequest": "或许我们可以达成一份避开旁人窥探的协议。",
-	"outerColor": [22, 22, 45],
-	"innerColor": [80, 20, 130],
+	"outerColor": [20, 20, 36],
+	"innerColor": [132, 90, 167],
 	"uniqueName": "暗影帷幕战术",
 	"uniques": [
 		"Comment [影跃晋升：陆地单位本回合未行动时可在己方领土空降；单位对全部非相邻敌方单位隐形。]",
