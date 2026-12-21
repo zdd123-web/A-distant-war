@@ -1,5 +1,21 @@
 [
     {
+	"name": "低地联邦",
+	"leaderName": "低地领袖",
+	"adjective": ["低地公民"],
+	"preferredVictoryType": "Diplomatic",
+	"outerColor": [34, 139, 34],
+	"innerColor": [144,238,144],
+	"uniqueName": "开田拓土",
+	"uniques": [
+ 		"[-10]% Strength <when fighting in [Water] tiles>",
+ 		"[+1 Food, +1 Production] from [Plains] tiles [in all cities]",
+                                "[Worker] units gain the [填海造陆] promotion",
+                                "[Military] units gain the [低地训练] promotion"
+ 	],
+	"cities": ["潮圩城","河淀港","泥滩邑","围垦府","沧泽城"]
+    },
+    {
 	"name": "地狱国度",
 	"leaderName": "地狱暴君",
 	"adjective": ["地狱子民"],
@@ -54,6 +70,7 @@
         "innerColor": [0, 200, 220],
         "uniqueName": "超算集群",
         "uniques": [
+            "Gain a free [算力核心] [in capital]",
             "[+1 Happiness] per [2] population [in all cities]",
             "[-10]% Strength <before the [Industrial era]>",
             "[-20]% Science cost of researching new Technologies"
@@ -111,7 +128,6 @@
     "uniqueName": "鲜血盛宴",
     "uniques": [
         "Comment [全部陆地单位获得吸血鬼种族晋升，击杀敌人回血并获取文化与科研。]",
-        "Comment [------------------]",
         "[Land] units gain the [血族] promotion"
     ],
     "cities": [

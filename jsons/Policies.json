@@ -18,7 +18,7 @@
                 "column": 2,                
                 "requires": [Piety],
                 "uniques": [
-                    "[+1 Faith] from every [Shrine]",
+                    "[+2 Faith] from every [Shrine]",
                     "[+2 Faith] from every [Temple]"
                 ]
             },
@@ -27,8 +27,10 @@
                 "row": 1,
                 "column": 5,
                 "requires": [Piety],
-                "uniques": ["[50]% of excess happiness converted to [Culture]",
-                "[50]% of excess happiness converted to [Gold]"
+                "uniques": [
+                "[50]% of excess happiness converted to [Culture]",
+                "[50]% of excess happiness converted to [Gold]",
+                "[50]% of excess happiness converted to [Faith]"
                 ]
             },
             {

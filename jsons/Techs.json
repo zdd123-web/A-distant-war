@@ -9,7 +9,7 @@
             {
                 "name": "月相历算",
                 "row": 4,
-                "cost": 120,
+                "cost": 55,
                 "prerequisites": ["Pottery"],
                 "uniqueTo": "玄蟾",
                 "quote": "'月有盈亏，世事循之。' ——月蟾帝君",
@@ -20,14 +20,14 @@
     {
         "columnNumber": 5,
         "era": "Medieval era",
-        "techCost": 485,
+        "techCost": 275,
         "buildingCost": 160,
         "wonderCost": 400,
         "techs": [
             {
                 "name": "银辉铸仪",
                 "row": 4,
-                "cost": 320,
+                "cost": 275,
                 "prerequisites": ["月相历算"],
                 "uniqueTo": "玄蟾",
                 "quote": "'铸银为镜，以揽清辉。'",

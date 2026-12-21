@@ -1,8 +1,19 @@
 [
     {
+        "name": "堤坝",
+        "replaces": "Aqueduct",
+        "uniqueTo": "低地联邦",
+        "requiredTech": "Engineering",
+        "cost": 120,
+        "culture": 1,
+        "happiness": 1,
+        "uniques": ["[50]% Food is carried over after population increases [in this city]"]
+    },
+    {
         "name": "数据演播厅",
         "replaces": "Amphitheater",
         "uniqueTo": "AI智思",
+        "requiredTech": "Drama and Poetry",
         "cost": 120,
         "culture": 3,
         "happiness": 2,
@@ -19,7 +30,6 @@
     {
         "name": "算力核心",
         "isWonder": true,
-        "replaces": "Palace",
         "uniqueTo": "AI智思",
         "cost": 0,
         "production": 3,
@@ -30,11 +40,9 @@
         "percentStatBonus": {
             "science": 200
         },
-        "uniques": [
-            "Indicates the capital city"
-        ],
+        "uniques": [ "Limited to [1] per Civilization"],
         "civilopediaText": [
-            {"text": "AI智思的专属首都建筑，替代宫殿。作为文明算力中枢，首都科研产出翻倍。"}
+            {"text": "AI智思的专属首都建筑。作为文明算力中枢，首都科研产出翻倍。"}
         ]
     },
     {
@@ -111,7 +119,7 @@
                 "uniqueTo": "影跃之域",
 	"replaces": "Walls",
 	"cost": 75,
-	"prereqTech": "Masonry",
+	"requiredTech": "Masonry",
 	"cityStrength": 10
 	"uniques": [
 		"[+2 Food, +1 Production] from [Mountain] tiles [in this city]"

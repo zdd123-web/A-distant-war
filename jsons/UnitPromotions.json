@@ -1,5 +1,19 @@
 [
     {
+        "name": "低地训练",
+        "uniques": [
+            "[This Unit] loses the [填海造陆] promotion",
+            "Double movement in [Plains]"
+        ]
+    },
+    {
+        "name": "填海造陆",
+        "uniques": [
+        "Turn this tile into a [Plains] tile <for [0] movement> <[1] times> <in [Water] tiles>",
+        "[This Unit] gains the [低地训练] promotion <for [0] movement> <[1] times>"
+        ]
+    },
+    {
         "name": "火失",
         "uniques": [
         "[Target Unit] gains the [灼伤] status for [3] turn(s) <upon damaging a [Military] unit>"

@@ -28,6 +28,21 @@
         ]
     },
     {
+    "name": "低土枪兵",
+    "unitType": "Sword",
+    "replaces": "Spearman",
+    "uniqueTo": "低地联邦",
+    "cost": 60,
+    "movement": 2,
+    "strength": 13,
+    "requiredTech": "Bronze Working",
+    "upgradesTo": "Pikeman",
+    "uniques": [
+        "[+50]% Strength <vs [Mounted] units>",
+        "[+10]% Strength <when fighting in [Plains] tiles>"
+    ]
+    },
+    {
     "name": "幽影弓手",
     "unitType": "Archery",
     "replaces": "Archer",
@@ -78,7 +93,7 @@
         "movement": 3,
         "requiredTech": "Agriculture",
         "uniques": [
-            "Can build [All] improvements on tiles",
+            "Can build [Land] improvements on tiles",
             "Can build [All Road] improvements on tiles"
         ],
         "uniqueName": "工程自律单元",
