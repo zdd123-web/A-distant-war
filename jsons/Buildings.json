@@ -1,5 +1,16 @@
 [
     {
+        "name": "海纳社",
+        "replaces": "Shrine",
+        "uniqueTo": "圣女教会",
+        "requiredTech": "Pottery",
+        "cost": 55,
+        "food": 1,
+        "faith": 2,
+        "happiness": 1,
+        "uniques": ["New [{Water} {Military}] units start with [15] XP [in this city]", "Destroyed when the city is captured"]
+    },
+    {
         "name": "堤坝",
         "replaces": "Aqueduct",
         "uniqueTo": "低地联邦",

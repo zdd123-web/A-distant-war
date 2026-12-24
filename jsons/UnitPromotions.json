@@ -1,5 +1,11 @@
 [
     {
+        "name": "钩住",
+        "uniques": [
+            "Cannot move"
+        ]
+    },
+    {
         "name": "低地训练",
         "uniques": [
             "[This Unit] loses the [填海造陆] promotion",

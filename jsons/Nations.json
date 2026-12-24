@@ -1,5 +1,37 @@
 [
     {
+	"name": "区",
+	"leaderName": "区王",
+	"adjective": ["蛐蛐"],
+	"preferredVictoryType": "Religion",
+	"outerColor": [138, 5, 105],
+	"innerColor": [50,103,107],
+	"uniqueName": "爆炸的艺术",
+	"uniques": [
+                                "[+50]% Unhappiness from [Population] [in all cities]",
+		"[+50]% unhappiness from the number of cities",
+ 		"[+3 Food, +3 Production] [in all cities]",
+ 		"[-2 Science, -2 Culture, -1 Happiness] [in all cities]",
+		"[+100]% Strength <for [Military] units> <when attacking>",
+		"[-90]% Strength <for [Military] units> <when defending>",
+ 	],
+	"cities": ["死都","爆破城","火药堡","火焰镇","灰烬城"]
+    },
+    {
+	"name": "圣女教会",
+	"leaderName": "神女教主",
+	"adjective": ["神选公民"],
+	"preferredVictoryType": "Religion",
+	"outerColor": [28, 70, 155],
+	"innerColor": [148,153,157],
+	"uniqueName": "圣光开路",
+	"uniques": [
+ 		"May choose [1] additional belief(s) of any type when [founding] a religion",
+ 		"[+2 Faith] [in all cities]"
+ 	],
+	"cities": ["圣都","祈恩城","颂礼堡","启明镇","守信城","光曜城","净思城","宣道城"]
+    },
+    {
 	"name": "低地联邦",
 	"leaderName": "低地领袖",
 	"adjective": ["低地公民"],
@@ -8,6 +40,7 @@
 	"innerColor": [144,238,144],
 	"uniqueName": "开田拓土",
 	"uniques": [
+ 		"[+15]% [Science] [in all cities] <with [1] to [2] neighboring [Plains] tiles>",
  		"[-10]% Strength <when fighting in [Water] tiles>",
  		"[+1 Food, +1 Production] from [Plains] tiles [in all cities]",
                                 "[Worker] units gain the [填海造陆] promotion",

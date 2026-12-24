@@ -19,13 +19,65 @@
         "unitType": "Civilian",
         "movement": 3,
         "cost": 80,
-        "requiredTech": "Pottery",
+        "requiredTech": "Agriculture",
         "uniques": [
             "[+1] Sight",
             "Founds a new city",
             "Excess Food converted to Production when under construction",
             "Requires at least [2] population"
         ]
+    },
+    {
+    "name": "自爆兵",
+    "unitType": "Scout",
+    "uniqueTo": "区",
+    "cost": 60,
+    "movement": 4,
+    "rangedStrength": 10,
+    "range": 4,
+    "strength": 10,
+    "requiredTech": "Agriculture",
+    "uniques": ["[-100]% maintenance costs",
+        "Nuclear weapon of Strength [0]",
+        "Blast radius [2]",
+        "Self-destructs when attacking"],
+    "attackSound": "missile"
+    },
+	{
+		"name": "钩锁船",
+		"unitType": "Melee Water",
+		"replaces": "Trireme",
+		"uniqueTo": "圣女教会",
+		"movement": 3,
+		"strength": 12,
+		"cost": 50,
+		"requiredTech": "Sailing",
+		"uniques": [
+		    "[Target Unit] gains the [钩住] status for [2] turn(s) <upon damaging a [Military] unit>", 
+		    "Double movement in [Coast]",
+		    "Cannot enter ocean tiles", 
+		    "Never appears as a Barbarian unit"
+		    ],
+		"upgradesTo": "Caravel",
+		"obsoleteTech": "Astronomy",
+		"attackSound": "nonmetalhit"
+	},
+    {
+    "name": "护教选民",
+    "unitType": "Scout",
+    "replaces": "新Settler",
+    "uniqueTo": "圣女教会",
+    "cost": 80,
+    "movement": 3,
+    "strength": 5,
+    "requiredTech": "Agriculture",
+    "upgradesTo": "Archer",
+    "promotions": ["Ignore terrain cost"],
+    "uniques": [
+            "Founds a new city <for [0] movement> <[1] times> <in [Land] tiles>",
+            "Excess Food converted to Production when under construction",
+            "Requires at least [2] population"
+    ]
     },
     {
     "name": "低土枪兵",
